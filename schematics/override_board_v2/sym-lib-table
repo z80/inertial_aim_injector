@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "sn74lvc165a")(type "KiCad")(uri "${KIPRJMOD}/sn74lvc165a.kicad_sym")(options "")(descr ""))
+  (lib (name "sn74lvc595a")(type "KiCad")(uri "${KIPRJMOD}/sn74lvc595a.kicad_sym")(options "")(descr ""))
+)
