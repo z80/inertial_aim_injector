@@ -3763,10 +3763,22 @@
 		(uuid "489ad403-8355-483c-8942-de37a41830a7")
 	)
 	(junction
+		(at 495.3 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "49515091-8451-4475-8bfe-2693b5de93ca")
+	)
+	(junction
 		(at 534.67 360.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4fa52453-630f-4f86-9ab6-25890b35fd48")
+	)
+	(junction
+		(at 414.02 180.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5310dba9-c14e-4a76-b5db-b400e383f60e")
 	)
 	(junction
 		(at 542.29 64.77)
@@ -3827,6 +3839,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "77083915-e9f0-491d-b8d7-95eae58b8518")
+	)
+	(junction
+		(at 414.02 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "80a2f921-d92a-4cb2-be75-b1a0b9974007")
 	)
 	(junction
 		(at 534.67 375.92)
@@ -3917,6 +3935,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e06b01b3-34ed-4da5-ac6f-a93b30cc033c")
+	)
+	(junction
+		(at 495.3 193.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e2183026-1a72-48c0-9290-f4d5981ac43c")
 	)
 	(junction
 		(at 66.04 372.11)
@@ -5806,6 +5830,16 @@
 	)
 	(wire
 		(pts
+			(xy 495.3 191.77) (xy 495.3 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8959c0e5-bb14-48da-9dac-1c35eb74e888")
+	)
+	(wire
+		(pts
 			(xy 430.53 381) (xy 430.53 383.54)
 		)
 		(stroke
@@ -6516,7 +6550,7 @@
 	)
 	(wire
 		(pts
-			(xy 495.3 134.62) (xy 495.3 137.16)
+			(xy 495.3 133.35) (xy 495.3 135.89)
 		)
 		(stroke
 			(width 0)
@@ -6813,6 +6847,16 @@
 			(type default)
 		)
 		(uuid "d079ee47-638a-4c71-ba0a-83549a311eee")
+	)
+	(wire
+		(pts
+			(xy 495.3 143.51) (xy 495.3 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0a58933-30e0-4fb8-afe3-03fb26310a68")
 	)
 	(wire
 		(pts
@@ -7176,6 +7220,16 @@
 	)
 	(wire
 		(pts
+			(xy 408.94 151.13) (xy 414.02 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e98d8d59-b856-4abf-b234-89999d272927")
+	)
+	(wire
+		(pts
 			(xy 534.67 365.76) (xy 537.21 365.76)
 		)
 		(stroke
@@ -7193,6 +7247,16 @@
 			(type default)
 		)
 		(uuid "ea6f0274-8165-43b2-b4cb-dde242729fef")
+	)
+	(wire
+		(pts
+			(xy 408.94 180.34) (xy 414.02 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb1cf3b8-3541-4261-a668-0737a3de5c36")
 	)
 	(wire
 		(pts
@@ -8651,86 +8715,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 509.27 151.13 270)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "03ca5273-059b-4647-8326-895fc7511b5b")
-		(property "Reference" "R19"
-			(at 509.27 144.78 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 509.27 147.32 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 509.27 152.908 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 509.27 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 509.27 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "url" "https://www.digikey.com/en/products/detail/yageo/RC0603JR-131KL/13694162"
-			(at 509.27 151.13 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "1eb1356e-858c-4b22-83eb-eb358a17636c")
-		)
-		(pin "1"
-			(uuid "3647ce36-8e0d-434c-a839-a13e96adc8e1")
-		)
-		(instances
-			(project "override_board_v2"
-				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3"
-					(reference "R19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:VDD")
-		(at 495.3 134.62 0)
+		(at 495.3 133.35 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8739,7 +8725,7 @@
 		(fields_autoplaced yes)
 		(uuid "049e13f0-74c6-4485-803f-903321a9827e")
 		(property "Reference" "#PWR088"
-			(at 495.3 138.43 0)
+			(at 495.3 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8748,7 +8734,7 @@
 			)
 		)
 		(property "Value" "VDD"
-			(at 495.3 129.54 0)
+			(at 495.3 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8756,7 +8742,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 495.3 134.62 0)
+			(at 495.3 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8765,7 +8751,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 495.3 134.62 0)
+			(at 495.3 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8774,7 +8760,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VDD\""
-			(at 495.3 134.62 0)
+			(at 495.3 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9595,6 +9581,83 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 509.27 151.13 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "16357006-15fc-4b82-bdb2-a973f16f4ff5")
+		(property "Reference" "R19"
+			(at 509.27 153.162 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 509.27 148.59 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 509.27 149.352 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 509.27 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 509.27 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/yageo/RC0603JR-1010KL/13694233"
+			(at 509.27 151.13 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "70c14de0-bbfc-42b0-b0a7-67cc844819d1")
+		)
+		(pin "1"
+			(uuid "0bed3637-f171-4184-8474-fac28e53efbc")
+		)
+		(instances
+			(project "override_board_v2"
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3"
+					(reference "R19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "tps22948:TPS22948")
 		(at 524.51 59.69 0)
 		(unit 1)
@@ -9880,84 +9943,6 @@
 			(project "override_board_v2"
 				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3"
 					(reference "#PWR043")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 509.27 199.39 270)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "180fe997-d1af-4c58-9221-4c61132aeef9")
-		(property "Reference" "R20"
-			(at 509.27 193.04 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 509.27 195.58 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 509.27 201.168 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 509.27 199.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 509.27 199.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "url" "https://www.digikey.com/en/products/detail/yageo/RC0603JR-131KL/13694162"
-			(at 509.27 199.39 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "41047d03-ddb3-42b3-b5c9-9c04f8eafc95")
-		)
-		(pin "1"
-			(uuid "a57d4d04-ac7b-4051-a6d6-4e539553e8b9")
-		)
-		(instances
-			(project "override_board_v2"
-				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3"
-					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -13088,24 +13073,24 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 420.37 151.13 90)
+		(at 495.3 187.96 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5e37f739-fa1e-4d81-8a12-0b7f68eeab93")
-		(property "Reference" "R16"
-			(at 420.37 144.78 90)
+		(uuid "5bf7c703-5995-4624-83e5-37768902b3e4")
+		(property "Reference" "R21"
+			(at 493.268 187.96 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "1k"
-			(at 420.37 147.32 90)
+		(property "Value" "10k"
+			(at 497.84 187.96 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13113,7 +13098,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 420.37 152.908 90)
+			(at 497.078 187.96 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13122,7 +13107,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 420.37 151.13 0)
+			(at 495.3 187.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13131,7 +13116,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 420.37 151.13 0)
+			(at 495.3 187.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13139,8 +13124,8 @@
 				(hide yes)
 			)
 		)
-		(property "url" "https://www.digikey.com/en/products/detail/yageo/RC0603JR-131KL/13694162"
-			(at 420.37 151.13 90)
+		(property "URL" "https://www.digikey.com/en/products/detail/yageo/RC0603JR-1010KL/13694233"
+			(at 495.3 187.96 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13149,15 +13134,92 @@
 			)
 		)
 		(pin "2"
-			(uuid "c9e9015a-13c1-4794-b60f-0b05cb75e2bb")
+			(uuid "09de2ae7-41f3-4189-bb03-f8fb56ea6bfe")
 		)
 		(pin "1"
-			(uuid "d0266e33-ca7e-48ae-8f12-95acbb7144e3")
+			(uuid "1a3f1fd0-cac4-497b-8834-031ce7d2d514")
 		)
 		(instances
 			(project "override_board_v2"
 				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3"
-					(reference "R16")
+					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 509.27 199.39 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5e4fb588-e99e-469b-9921-454ebf511cc4")
+		(property "Reference" "R20"
+			(at 509.27 201.422 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 509.27 196.85 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 509.27 197.612 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 509.27 199.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 509.27 199.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/yageo/RC0603JR-1010KL/13694233"
+			(at 509.27 199.39 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "fa20be3d-0e84-4d47-b6ac-9cdceca47bf7")
+		)
+		(pin "1"
+			(uuid "511d22b8-76b9-4443-9e89-419063fb9cff")
+		)
+		(instances
+			(project "override_board_v2"
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3"
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -17066,6 +17128,83 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 495.3 139.7 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c0472459-16c9-4de8-a578-96ca0d880e29")
+		(property "Reference" "R22"
+			(at 493.268 139.7 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 497.84 139.7 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 497.078 139.7 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 495.3 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 495.3 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/yageo/RC0603JR-1010KL/13694233"
+			(at 495.3 139.7 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "aea88063-f452-47db-bb02-9dd08af5322e")
+		)
+		(pin "1"
+			(uuid "d7826c5e-99af-48f4-b901-27586780e19b")
+		)
+		(instances
+			(project "override_board_v2"
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3"
+					(reference "R22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 521.97 76.2 0)
 		(unit 1)
@@ -17261,83 +17400,6 @@
 			(project "override_board_v2"
 				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3"
 					(reference "C4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 420.37 180.34 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c48dab62-9563-44ff-b81b-7f6460e1fd8f")
-		(property "Reference" "R14"
-			(at 420.37 173.99 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 420.37 176.53 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 420.37 182.118 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 420.37 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 420.37 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "url" "https://www.digikey.com/en/products/detail/yageo/RC0603JR-131KL/13694162"
-			(at 420.37 180.34 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "ac452da4-ba00-459b-83db-9d2ad9f79eab")
-		)
-		(pin "1"
-			(uuid "73000f5b-84fe-4b2e-a07e-f0cc6bdeafc4")
-		)
-		(instances
-			(project "override_board_v2"
-				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3"
-					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -17612,22 +17674,22 @@
 			)
 		)
 		(pin "4"
-			(uuid "b754c38c-24e9-4514-8bca-9cd7ae770467")
+			(uuid "b754c38c-24e9-4514-8bca-9cd7ae770468")
 		)
 		(pin "2"
-			(uuid "6e519b4d-c363-4f9a-b7d6-473412416378")
+			(uuid "6e519b4d-c363-4f9a-b7d6-473412416379")
 		)
 		(pin "3"
-			(uuid "de74768c-9fa3-42e6-b0d4-ec24354a3959")
+			(uuid "de74768c-9fa3-42e6-b0d4-ec24354a395a")
 		)
 		(pin "1"
-			(uuid "5a8b281d-e45f-421f-a2dc-e0a0deeb7491")
+			(uuid "5a8b281d-e45f-421f-a2dc-e0a0deeb7492")
 		)
 		(pin "6"
-			(uuid "8e0505f1-1e94-4529-a4dc-3aae620b4921")
+			(uuid "8e0505f1-1e94-4529-a4dc-3aae620b4922")
 		)
 		(pin "5"
-			(uuid "39dd4231-0dc2-4c67-820b-f27357d73250")
+			(uuid "39dd4231-0dc2-4c67-820b-f27357d73251")
 		)
 		(instances
 			(project "override_board_v2"
@@ -18336,6 +18398,83 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 420.37 180.34 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e48cabf8-e415-40a7-a4dd-95dec77bebd9")
+		(property "Reference" "R14"
+			(at 420.37 182.372 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 420.37 177.8 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 420.37 178.562 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 420.37 180.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 420.37 180.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/yageo/RC0603JR-1010KL/13694233"
+			(at 420.37 180.34 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "afb759f9-fe40-4d4f-92a9-0490621c5730")
+		)
+		(pin "1"
+			(uuid "a045081d-27cf-4cb8-810b-24f2edf16021")
+		)
+		(instances
+			(project "override_board_v2"
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3"
+					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 144.78 281.94 0)
 		(unit 1)
@@ -18457,13 +18596,13 @@
 			)
 		)
 		(pin "4"
-			(uuid "b754c38c-24e9-4514-8bca-9cd7ae770467")
+			(uuid "b754c38c-24e9-4514-8bca-9cd7ae770469")
 		)
 		(pin "2"
 			(uuid "03056ba5-ba7e-4279-8956-bb5ae84e61b1")
 		)
 		(pin "3"
-			(uuid "de74768c-9fa3-42e6-b0d4-ec24354a3959")
+			(uuid "de74768c-9fa3-42e6-b0d4-ec24354a395b")
 		)
 		(pin "1"
 			(uuid "334e7344-5e32-4abe-a032-b231c832d494")
@@ -18472,7 +18611,7 @@
 			(uuid "7e8764e8-e827-49fe-bc14-06a1c1c22609")
 		)
 		(pin "5"
-			(uuid "39dd4231-0dc2-4c67-820b-f27357d73250")
+			(uuid "39dd4231-0dc2-4c67-820b-f27357d73252")
 		)
 		(instances
 			(project "override_board_v2"
@@ -19365,6 +19504,83 @@
 			(project "override_board_v2"
 				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3"
 					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 420.37 151.13 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fb036c8e-3708-49ca-ae53-c60a17645439")
+		(property "Reference" "R16"
+			(at 420.37 153.162 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 420.37 148.59 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 420.37 149.352 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 420.37 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 420.37 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/yageo/RC0603JR-1010KL/13694233"
+			(at 420.37 151.13 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3ffb772e-81ff-4e30-8b27-1a4dbfcb2373")
+		)
+		(pin "1"
+			(uuid "60436010-6cab-41e4-9476-cc1ca691127f")
+		)
+		(instances
+			(project "override_board_v2"
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3"
+					(reference "R16")
 					(unit 1)
 				)
 			)
