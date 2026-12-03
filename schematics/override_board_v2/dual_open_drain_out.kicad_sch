@@ -1,0 +1,1736 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "2c6b2091-38d2-4a20-b673-0b1e038633cd")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Transistor_BJT:BC847BDW1"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "Q"
+				(at 5.08 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "BC847BDW1"
+				(at 5.08 -1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+				(at 5.08 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://www.onsemi.com/pub_link/Collateral/BC846BDW1T1-D.PDF"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "100mA IC, 45V Vce, Dual NPN/NPN Transistors, SOT-363"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "NPN/NPN Transistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SOT?363*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "BC847BDW1_0_1"
+				(polyline
+					(pts
+						(xy 0.635 1.905) (xy 0.635 -1.905)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 0.635) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 -0.635) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.27 0)
+					(radius 2.8194)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.778) (xy 1.778 -1.27) (xy 2.286 -2.286) (xy 1.27 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "BC847BDW1_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "C1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "E1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "BC847BDW1_2_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "C2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "E2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 129.54 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3baf79ed-a640-455c-bf81-ead47ead72b1")
+	)
+	(junction
+		(at 129.54 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9f0d7f30-efba-4aa9-bfbf-a2c46f17c607")
+	)
+	(wire
+		(pts
+			(xy 129.54 111.76) (xy 129.54 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "024a2191-85e6-476d-af30-0db2369f91bb")
+	)
+	(wire
+		(pts
+			(xy 132.08 101.6) (xy 129.54 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "066404fd-014d-4f81-8b62-127b211949fd")
+	)
+	(wire
+		(pts
+			(xy 129.54 101.6) (xy 129.54 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3911f6c1-bbf9-499b-a281-58c35b714e47")
+	)
+	(wire
+		(pts
+			(xy 124.46 72.39) (xy 129.54 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bb748e0-66f0-4f21-9db6-55a16652ea86")
+	)
+	(wire
+		(pts
+			(xy 139.7 72.39) (xy 142.24 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cec3887-8ac7-4673-b438-379441e5b4fd")
+	)
+	(wire
+		(pts
+			(xy 149.86 106.68) (xy 149.86 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8dc2a844-d892-4e1b-8a62-00d444ce1f82")
+	)
+	(wire
+		(pts
+			(xy 129.54 82.55) (xy 129.54 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a62d8bfc-a089-4ac5-bcf1-ea8f6e168607")
+	)
+	(wire
+		(pts
+			(xy 124.46 101.6) (xy 129.54 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a80a0001-c415-4083-8fdd-6349e0f0a65e")
+	)
+	(wire
+		(pts
+			(xy 149.86 77.47) (xy 149.86 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b844c70a-b80e-4b07-bf9c-b721fd8589c3")
+	)
+	(wire
+		(pts
+			(xy 132.08 72.39) (xy 129.54 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6ef7e98-1604-4003-97be-168b24992d2b")
+	)
+	(wire
+		(pts
+			(xy 139.7 101.6) (xy 142.24 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d16ba6a6-7809-4cc0-b172-7f16e97afc5d")
+	)
+	(wire
+		(pts
+			(xy 149.86 95.25) (xy 160.02 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0135020-3467-4cf4-87a1-567396b0a68e")
+	)
+	(wire
+		(pts
+			(xy 149.86 67.31) (xy 149.86 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0998d71-95f4-4346-8de7-f7e3c3a89fdc")
+	)
+	(wire
+		(pts
+			(xy 149.86 66.04) (xy 160.02 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e48150ed-e21c-4f75-8c72-7b51197d537b")
+	)
+	(wire
+		(pts
+			(xy 129.54 72.39) (xy 129.54 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb0640e1-c4d1-4dbc-94da-a6346f9fff3f")
+	)
+	(wire
+		(pts
+			(xy 149.86 96.52) (xy 149.86 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9ec4dda-cbce-49c0-832a-94db3b3f5b5a")
+	)
+	(hierarchical_label "in_b"
+		(shape input)
+		(at 124.46 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6d8fec4b-b350-48fe-962d-d86d9c88d5f3")
+	)
+	(hierarchical_label "in_a"
+		(shape input)
+		(at 124.46 72.39 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7801c7ea-22a3-4256-b9ef-08810947737b")
+	)
+	(hierarchical_label "out_b"
+		(shape input)
+		(at 160.02 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "92f037e6-55d4-4563-928f-5c3f437192d4")
+	)
+	(hierarchical_label "out_a"
+		(shape input)
+		(at 160.02 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ecea0499-5184-4970-bd78-b6df4a288a77")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 149.86 80.01 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "122abe38-08c3-44d5-ac2b-cc12895f26ab")
+		(property "Reference" "#PWR092"
+			(at 149.86 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 149.86 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 149.86 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 149.86 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9b8c781c-b4d9-4bcb-b171-91413c715e76")
+		)
+		(instances
+			(project "override_board_v2"
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/210f364b-e08a-4c70-8404-e27ca3eec97c"
+					(reference "#PWR094")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/4f1de2f1-9d62-48f8-9707-2fe9ebf8638f"
+					(reference "#PWR0102")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/544a7e99-a5b2-4485-951b-1b85aa6e19d0"
+					(reference "#PWR0110")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/7249411e-56a0-40ce-ad6d-29c4504ab80c"
+					(reference "#PWR082")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/8be69295-6515-4150-9a0e-2d5fcf26511e"
+					(reference "#PWR092")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/a822bdaa-ffae-47d2-9418-3274270512de"
+					(reference "#PWR086")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/b654f9cb-8709-481e-ac7e-9a2a19d8fd90"
+					(reference "#PWR0106")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/e315a886-6a82-4e02-bdd6-d011e1c572a5"
+					(reference "#PWR0114")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 129.54 78.74 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "31fd567c-cea0-41f5-8e00-f8537e6ab9d8")
+		(property "Reference" "R23"
+			(at 132.08 77.4699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100k"
+			(at 132.08 80.0099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 131.318 78.74 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 129.54 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 129.54 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "url" "https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100KL/726889"
+			(at 129.54 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "60b10b8b-80d8-4fae-8a06-951e1f2f00f1")
+		)
+		(pin "1"
+			(uuid "9227f19b-1a33-4270-965e-2a06d8a0544c")
+		)
+		(instances
+			(project "override_board_v2"
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/210f364b-e08a-4c70-8404-e27ca3eec97c"
+					(reference "R21")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/4f1de2f1-9d62-48f8-9707-2fe9ebf8638f"
+					(reference "R35")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/544a7e99-a5b2-4485-951b-1b85aa6e19d0"
+					(reference "R43")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/7249411e-56a0-40ce-ad6d-29c4504ab80c"
+					(reference "R13")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/8be69295-6515-4150-9a0e-2d5fcf26511e"
+					(reference "R23")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/a822bdaa-ffae-47d2-9418-3274270512de"
+					(reference "R17")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/b654f9cb-8709-481e-ac7e-9a2a19d8fd90"
+					(reference "R39")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/e315a886-6a82-4e02-bdd6-d011e1c572a5"
+					(reference "R47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 129.54 114.3 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "410fca16-0090-4cc2-95bb-02595b195d48")
+		(property "Reference" "#PWR091"
+			(at 129.54 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 129.54 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 129.54 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d0030e0f-8f79-490e-9011-20c38a3a3625")
+		)
+		(instances
+			(project "override_board_v2"
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/210f364b-e08a-4c70-8404-e27ca3eec97c"
+					(reference "#PWR089")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/4f1de2f1-9d62-48f8-9707-2fe9ebf8638f"
+					(reference "#PWR0101")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/544a7e99-a5b2-4485-951b-1b85aa6e19d0"
+					(reference "#PWR0109")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/7249411e-56a0-40ce-ad6d-29c4504ab80c"
+					(reference "#PWR081")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/8be69295-6515-4150-9a0e-2d5fcf26511e"
+					(reference "#PWR091")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/a822bdaa-ffae-47d2-9418-3274270512de"
+					(reference "#PWR085")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/b654f9cb-8709-481e-ac7e-9a2a19d8fd90"
+					(reference "#PWR0105")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/e315a886-6a82-4e02-bdd6-d011e1c572a5"
+					(reference "#PWR0113")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 149.86 109.22 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9e2da542-b27f-47ce-bbd3-43eb267150be")
+		(property "Reference" "#PWR093"
+			(at 149.86 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 149.86 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 149.86 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 149.86 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "05d88499-9a61-4a4c-a287-c2cd68a83022")
+		)
+		(instances
+			(project "override_board_v2"
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/210f364b-e08a-4c70-8404-e27ca3eec97c"
+					(reference "#PWR096")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/4f1de2f1-9d62-48f8-9707-2fe9ebf8638f"
+					(reference "#PWR0103")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/544a7e99-a5b2-4485-951b-1b85aa6e19d0"
+					(reference "#PWR0111")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/7249411e-56a0-40ce-ad6d-29c4504ab80c"
+					(reference "#PWR083")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/8be69295-6515-4150-9a0e-2d5fcf26511e"
+					(reference "#PWR093")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/a822bdaa-ffae-47d2-9418-3274270512de"
+					(reference "#PWR087")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/b654f9cb-8709-481e-ac7e-9a2a19d8fd90"
+					(reference "#PWR0107")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/e315a886-6a82-4e02-bdd6-d011e1c572a5"
+					(reference "#PWR0115")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 129.54 85.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ab25ec2c-0514-43ca-ba69-177909426758")
+		(property "Reference" "#PWR090"
+			(at 129.54 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 129.54 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 129.54 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "35215ce5-b11a-4e94-a90d-63807bc02089")
+		)
+		(instances
+			(project "override_board_v2"
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/210f364b-e08a-4c70-8404-e27ca3eec97c"
+					(reference "#PWR088")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/4f1de2f1-9d62-48f8-9707-2fe9ebf8638f"
+					(reference "#PWR0100")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/544a7e99-a5b2-4485-951b-1b85aa6e19d0"
+					(reference "#PWR0108")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/7249411e-56a0-40ce-ad6d-29c4504ab80c"
+					(reference "#PWR076")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/8be69295-6515-4150-9a0e-2d5fcf26511e"
+					(reference "#PWR090")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/a822bdaa-ffae-47d2-9418-3274270512de"
+					(reference "#PWR084")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/b654f9cb-8709-481e-ac7e-9a2a19d8fd90"
+					(reference "#PWR0104")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/e315a886-6a82-4e02-bdd6-d011e1c572a5"
+					(reference "#PWR0112")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 129.54 107.95 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b7197e0e-eca9-4989-b1b8-2c9a321aa659")
+		(property "Reference" "R24"
+			(at 132.08 106.6799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100k"
+			(at 132.08 109.2199 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 131.318 107.95 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 129.54 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 129.54 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "url" "https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100KL/726889"
+			(at 129.54 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "4d9d9690-c4a9-4b4d-a527-e92460d46a69")
+		)
+		(pin "1"
+			(uuid "bded8388-30af-42ce-aaed-944d4ce28c6a")
+		)
+		(instances
+			(project "override_board_v2"
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/210f364b-e08a-4c70-8404-e27ca3eec97c"
+					(reference "R22")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/4f1de2f1-9d62-48f8-9707-2fe9ebf8638f"
+					(reference "R36")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/544a7e99-a5b2-4485-951b-1b85aa6e19d0"
+					(reference "R44")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/7249411e-56a0-40ce-ad6d-29c4504ab80c"
+					(reference "R14")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/8be69295-6515-4150-9a0e-2d5fcf26511e"
+					(reference "R24")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/a822bdaa-ffae-47d2-9418-3274270512de"
+					(reference "R18")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/b654f9cb-8709-481e-ac7e-9a2a19d8fd90"
+					(reference "R40")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/e315a886-6a82-4e02-bdd6-d011e1c572a5"
+					(reference "R48")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_BJT:BC847BDW1")
+		(at 147.32 101.6 0)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cf2c3e09-5f1e-4106-863e-11100a9172e7")
+		(property "Reference" "Q3"
+			(at 152.4 100.3299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BC847BDW1"
+			(at 152.4 102.8699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+			(at 152.4 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.onsemi.com/pub_link/Collateral/BC846BDW1T1-D.PDF"
+			(at 147.32 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100mA IC, 45V Vce, Dual NPN/NPN Transistors, SOT-363"
+			(at 147.32 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "58cfbc50-08ae-4325-afd9-c7fd949175bf")
+		)
+		(pin "2"
+			(uuid "6e519b4d-c363-4f9a-b7d6-473412416379")
+		)
+		(pin "3"
+			(uuid "fd93054e-c982-4b85-83a0-70e707a421f1")
+		)
+		(pin "1"
+			(uuid "5a8b281d-e45f-421f-a2dc-e0a0deeb7492")
+		)
+		(pin "6"
+			(uuid "8e0505f1-1e94-4529-a4dc-3aae620b4922")
+		)
+		(pin "5"
+			(uuid "0a7eba49-fe32-4039-9251-8695fed118ed")
+		)
+		(instances
+			(project "override_board_v2"
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/210f364b-e08a-4c70-8404-e27ca3eec97c"
+					(reference "Q5")
+					(unit 2)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/4f1de2f1-9d62-48f8-9707-2fe9ebf8638f"
+					(reference "Q6")
+					(unit 2)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/544a7e99-a5b2-4485-951b-1b85aa6e19d0"
+					(reference "Q8")
+					(unit 2)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/7249411e-56a0-40ce-ad6d-29c4504ab80c"
+					(reference "Q1")
+					(unit 2)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/8be69295-6515-4150-9a0e-2d5fcf26511e"
+					(reference "Q3")
+					(unit 2)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/a822bdaa-ffae-47d2-9418-3274270512de"
+					(reference "Q2")
+					(unit 2)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/b654f9cb-8709-481e-ac7e-9a2a19d8fd90"
+					(reference "Q7")
+					(unit 2)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/e315a886-6a82-4e02-bdd6-d011e1c572a5"
+					(reference "Q9")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 135.89 101.6 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d618de97-494b-488c-ab62-6fc01498dbd4")
+		(property "Reference" "R26"
+			(at 135.89 103.632 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 135.89 99.06 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 135.89 99.822 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 135.89 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 135.89 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/yageo/RC0603JR-1010KL/13694233"
+			(at 135.89 101.6 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "b7ea26bd-b145-4188-8677-a8d6ded51b85")
+		)
+		(pin "1"
+			(uuid "58ed7ca1-00ec-4da0-b1da-4b3b16424660")
+		)
+		(instances
+			(project "override_board_v2"
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/210f364b-e08a-4c70-8404-e27ca3eec97c"
+					(reference "R34")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/4f1de2f1-9d62-48f8-9707-2fe9ebf8638f"
+					(reference "R38")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/544a7e99-a5b2-4485-951b-1b85aa6e19d0"
+					(reference "R46")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/7249411e-56a0-40ce-ad6d-29c4504ab80c"
+					(reference "R16")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/8be69295-6515-4150-9a0e-2d5fcf26511e"
+					(reference "R26")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/a822bdaa-ffae-47d2-9418-3274270512de"
+					(reference "R20")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/b654f9cb-8709-481e-ac7e-9a2a19d8fd90"
+					(reference "R42")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/e315a886-6a82-4e02-bdd6-d011e1c572a5"
+					(reference "R50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 135.89 72.39 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e94e9973-11bf-443a-99e1-66a80726bdcd")
+		(property "Reference" "R25"
+			(at 135.89 74.422 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 135.89 69.85 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 135.89 70.612 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 135.89 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 135.89 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/yageo/RC0603JR-1010KL/13694233"
+			(at 135.89 72.39 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "9e48476d-2634-45d8-a9fb-06d08fd9477b")
+		)
+		(pin "1"
+			(uuid "6bd7837a-1297-4b66-b4ec-1eb0d8c2172a")
+		)
+		(instances
+			(project "override_board_v2"
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/210f364b-e08a-4c70-8404-e27ca3eec97c"
+					(reference "R33")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/4f1de2f1-9d62-48f8-9707-2fe9ebf8638f"
+					(reference "R37")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/544a7e99-a5b2-4485-951b-1b85aa6e19d0"
+					(reference "R45")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/7249411e-56a0-40ce-ad6d-29c4504ab80c"
+					(reference "R15")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/8be69295-6515-4150-9a0e-2d5fcf26511e"
+					(reference "R25")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/a822bdaa-ffae-47d2-9418-3274270512de"
+					(reference "R19")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/b654f9cb-8709-481e-ac7e-9a2a19d8fd90"
+					(reference "R41")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/e315a886-6a82-4e02-bdd6-d011e1c572a5"
+					(reference "R49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_BJT:BC847BDW1")
+		(at 147.32 72.39 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f9be6e1f-3a85-42c8-a22f-997b4872c63c")
+		(property "Reference" "Q3"
+			(at 152.4 71.1199 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BC847BDW1"
+			(at 152.4 73.6599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+			(at 152.4 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.onsemi.com/pub_link/Collateral/BC846BDW1T1-D.PDF"
+			(at 147.32 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100mA IC, 45V Vce, Dual NPN/NPN Transistors, SOT-363"
+			(at 147.32 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "b754c38c-24e9-4514-8bca-9cd7ae770469")
+		)
+		(pin "2"
+			(uuid "c8985d63-6464-40f7-9065-4d44f9c0bcb4")
+		)
+		(pin "3"
+			(uuid "de74768c-9fa3-42e6-b0d4-ec24354a395b")
+		)
+		(pin "1"
+			(uuid "a16065cc-f054-4d5b-ac97-da45e913eba8")
+		)
+		(pin "6"
+			(uuid "cbc64c35-e404-4c9c-8819-5c56025eb986")
+		)
+		(pin "5"
+			(uuid "39dd4231-0dc2-4c67-820b-f27357d73252")
+		)
+		(instances
+			(project "override_board_v2"
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/210f364b-e08a-4c70-8404-e27ca3eec97c"
+					(reference "Q5")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/4f1de2f1-9d62-48f8-9707-2fe9ebf8638f"
+					(reference "Q6")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/544a7e99-a5b2-4485-951b-1b85aa6e19d0"
+					(reference "Q8")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/7249411e-56a0-40ce-ad6d-29c4504ab80c"
+					(reference "Q1")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/8be69295-6515-4150-9a0e-2d5fcf26511e"
+					(reference "Q3")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/a822bdaa-ffae-47d2-9418-3274270512de"
+					(reference "Q2")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/b654f9cb-8709-481e-ac7e-9a2a19d8fd90"
+					(reference "Q7")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/e315a886-6a82-4e02-bdd6-d011e1c572a5"
+					(reference "Q9")
+					(unit 1)
+				)
+			)
+		)
+	)
+)
