@@ -12800,6 +12800,83 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 326.39 302.26 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6ae83b2a-d577-4db5-9006-ab2cc2e8aa2a")
+		(property "Reference" "R122"
+			(at 326.39 295.91 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22"
+			(at 326.39 298.45 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 326.39 304.038 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 326.39 302.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 326.39 302.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "url" "https://www.digikey.com/en/products/detail/yageo/AC0603JR-0722RL/5896409?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJgBZ4BdAgBwBcoQBlVgJwEsAdgHMQAXwLUADAA4ArAhDJI6bPiKkQ1agAIA8gAsAtlhBMQbDgFUBfVrpQBZHGiwBXHjjEEAtNQVLeVzViSDJ5BlFxTQ0PLD4sVkIeU1EgA"
+			(at 326.39 302.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "56cef63c-831c-4291-84d1-6cf0190e55e4")
+		)
+		(pin "2"
+			(uuid "6691e00d-accc-49fb-85ff-eadf1801cbf5")
+		)
+		(instances
+			(project "override_board_v2"
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3"
+					(reference "R122")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 551.18 40.64 0)
 		(unit 1)
