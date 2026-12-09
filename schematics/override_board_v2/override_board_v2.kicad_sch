@@ -13256,7 +13256,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
 			(at 336.55 73.66 0)
 			(effects
 				(font
@@ -13275,6 +13275,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 336.55 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "url" "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC595APWR/28176522?s=N4IgjCBcoLQExVAYygFwE4FcCmAaEA9lANogCsIAugL7X4KSkDKAcgOwAsAMgGoDCZAJxkAglWpA"
 			(at 336.55 73.66 0)
 			(effects
 				(font
@@ -13601,7 +13610,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
 			(at 200.66 73.66 0)
 			(effects
 				(font
@@ -13620,6 +13629,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 200.66 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "url" "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC165APWR/25318398?s=N4IgjCBcoLQExVAYygFwE4FcCmAaEA9lANogCsIAugL7X4KSkDKAcgOwAsAMgGoDCYAGxkAglWpA"
 			(at 200.66 73.66 0)
 			(effects
 				(font
@@ -14414,7 +14432,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
 			(at 252.73 82.55 0)
 			(effects
 				(font
@@ -14433,6 +14451,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 252.73 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "url" "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC165APWR/25318398?s=N4IgjCBcoLQExVAYygFwE4FcCmAaEA9lANogCsIAugL7X4KSkDKAcgOwAsAMgGoDCYAGxkAglWpA"
 			(at 252.73 82.55 0)
 			(effects
 				(font
@@ -16915,6 +16942,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 397.51 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "url" "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC595APWR/28176522?s=N4IgjCBcoLQExVAYygFwE4FcCmAaEA9lANogCsIAugL7X4KSkDKAcgOwAsAMgGoDCZAJxkAglWpA"
 			(at 397.51 73.66 0)
 			(effects
 				(font

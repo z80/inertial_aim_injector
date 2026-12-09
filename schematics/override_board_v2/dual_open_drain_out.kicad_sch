@@ -1358,6 +1358,15 @@
 				(hide yes)
 			)
 		)
+		(property "url" "https://www.digikey.com/en/products/detail/onsemi/BC847BDW1T1G/1748979?s=N4IgjCBcoGwJxVAYygMwIYBsDOBTANCAPZQDaIALAAxwDMdIAuoQA4AuUIAymwE4CWAOwDmIAL6EA7BUQgUkDDgLEyIAExVaMeiEIat1XeDVg4FSUbAmzADkvWArFXumHEQlddqXcBzI%2BODkaSZhQ6Aa4WEXAwztEwEMwg7Jw8AiLiHnA2CNByaFh4hCSQ5M6MEiAAtN558nwArsol5EEVhFUQdQVKxaq07iCxVJoIhBQUduM2UyC%2B-uCSalHgTkyVVbnIUI3NqolilbXkfOiC2PzYbES8AATovLzoAJ5MhDCy-AAmnJ1UgylICAjGxnixcJx0NgUIcgA"
+			(at 147.32 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "4"
 			(uuid "58cfbc50-08ae-4325-afd9-c7fd949175bf")
 		)
@@ -1670,6 +1679,15 @@
 			)
 		)
 		(property "Description" "100mA IC, 45V Vce, Dual NPN/NPN Transistors, SOT-363"
+			(at 147.32 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "url" "https://www.digikey.com/en/products/detail/onsemi/BC847BDW1T1G/1748979?s=N4IgjCBcoGwJxVAYygMwIYBsDOBTANCAPZQDaIALAAxwDMdIAuoQA4AuUIAymwE4CWAOwDmIAL6EA7BUQgUkDDgLEyIAExVaMeiEIat1XeDVg4FSUbAmzADkvWArFXumHEQlddqXcBzI%2BODkaSZhQ6Aa4WEXAwztEwEMwg7Jw8AiLiHnA2CNByaFh4hCSQ5M6MEiAAtN558nwArsol5EEVhFUQdQVKxaq07iCxVJoIhBQUduM2UyC%2B-uCSalHgTkyVVbnIUI3NqolilbXkfOiC2PzYbES8AATovLzoAJ5MhDCy-AAmnJ1UgylICAjGxnixcJx0NgUIcgA"
 			(at 147.32 72.39 0)
 			(effects
 				(font
