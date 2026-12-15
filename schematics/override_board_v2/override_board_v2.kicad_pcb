@@ -23809,7 +23809,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23-5"
 		(layer "B.Cu")
 		(uuid "02c33102-8e5e-4730-9fb8-ef9a7e18c5c7")
-		(at 160.725 114.625 -90)
+		(at 160.716885 112.914861 -90)
 		(descr "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U23"
@@ -25484,7 +25484,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "0a5c216a-899a-408f-9967-8d4b49dd43fb")
-		(at 170.4 116.4 180)
+		(at 170.391885 114.689861 180)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C53"
@@ -27991,11 +27991,11 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "2974186a-c943-4163-be99-21bb937dfae2")
-		(at 156 130.475 -90)
+		(at 152.525 116.6)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R124"
-			(at 0 1.43 90)
+			(at 0 1.43 0)
 			(layer "B.SilkS")
 			(uuid "ab0fcdb5-6731-4611-aab1-e38230ed57a6")
 			(effects
@@ -28007,7 +28007,7 @@
 			)
 		)
 		(property "Value" "22"
-			(at 0 -1.43 90)
+			(at 0 -1.43 0)
 			(layer "B.Fab")
 			(uuid "4ece4430-449c-4eed-8ef2-d25cc887a1f1")
 			(effects
@@ -28019,7 +28019,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "e7627f42-887d-4d5a-ab28-12039f1e089b")
@@ -28032,7 +28032,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "34be6676-6328-4b8e-a491-fe0bd9796770")
@@ -28045,7 +28045,7 @@
 			)
 		)
 		(property "url" "https://www.digikey.com/en/products/detail/yageo/AC0603JR-0722RL/5896409?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJgBZ4BdAgBwBcoQBlVgJwEsAdgHMQAXwLUADAA4ArAhDJI6bPiKkQ1agAIA8gAsAtlhBMQbDgFUBfVrpQBZHGiwBXHjjEEAtNQVLeVzViSDJ5BlFxTQ0PLD4sVkIeU1EgA"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -28064,16 +28064,6 @@
 		(sheetfile "override_board_v2.kicad_sch")
 		(attr smd)
 		(fp_line
-			(start -0.237258 0.5225)
-			(end 0.237258 0.5225)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "32c5b29d-c340-42e6-b0aa-6136a37da5dd")
-		)
-		(fp_line
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
@@ -28082,6 +28072,16 @@
 			)
 			(layer "B.SilkS")
 			(uuid "71080309-f09f-4145-af07-c4a0e746c0fe")
+		)
+		(fp_line
+			(start -0.237258 0.5225)
+			(end 0.237258 0.5225)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "32c5b29d-c340-42e6-b0aa-6136a37da5dd")
 		)
 		(fp_rect
 			(start -1.48 0.73)
@@ -28106,7 +28106,7 @@
 			(uuid "7ea10472-fdb3-4d8a-8e9f-50c280df82c8")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(uuid "bf3f1c6d-b345-4919-9973-019e578a4bdb")
 			(effects
@@ -28118,7 +28118,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0 270)
+			(at -0.825 0)
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
@@ -28127,7 +28127,7 @@
 			(uuid "a3a15354-aea9-45cb-8ec5-47b4b263223f")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0 270)
+			(at 0.825 0)
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
@@ -28297,7 +28297,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "2bf2c1fc-1af0-4f13-a0a2-38bfee753606")
-		(at 170.625 109 180)
+		(at 170.625 108.4 180)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C50"
@@ -28443,7 +28443,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "2c57ede9-948d-4744-ad8a-222292d787e1")
-		(at 157.425 114.525)
+		(at 157.416885 112.814861)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R111"
@@ -29055,7 +29055,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23-5"
 		(layer "B.Cu")
 		(uuid "30eb69f2-d4a6-4ed4-a430-d9b746651734")
-		(at 170.625 106.5)
+		(at 170.625 105.9)
 		(descr "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U24"
@@ -29458,13 +29458,13 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "31473161-9cce-45ff-8480-ecefe122fe43")
-		(at 169.3 130.175 -90)
+		(at 171.8 116.6 180)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R134"
-			(at 0 1.43 90)
+			(at 0 2.13 0)
 			(layer "B.SilkS")
-			(uuid "bedf9d40-e9c2-4498-856f-c4385c03f6a3")
+			(uuid "2af8a944-e6b4-4274-9ece-71b0ece2087b")
 			(effects
 				(font
 					(size 1 1)
@@ -29474,9 +29474,9 @@
 			)
 		)
 		(property "Value" "22"
-			(at 0 -1.43 90)
+			(at 0 -1.43 0)
 			(layer "B.Fab")
-			(uuid "77c4cf1f-baac-4331-9ff2-ee3dab50a961")
+			(uuid "e7f18341-aab6-47c8-b10b-97aaac50eb75")
 			(effects
 				(font
 					(size 1 1)
@@ -29486,10 +29486,10 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "9cfcea29-9990-40b8-aa01-e57c844c26ab")
+			(uuid "22ad84a3-e1a5-4f53-816e-2fa7d6efba0d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29499,10 +29499,10 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "f672097b-131b-4864-96d8-c56355121032")
+			(uuid "bbed6cbf-04d4-4cb8-b672-7818734bb766")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29512,7 +29512,7 @@
 			)
 		)
 		(property "url" "https://www.digikey.com/en/products/detail/yageo/AC0603JR-0722RL/5896409?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJgBZ4BdAgBwBcoQBlVgJwEsAdgHMQAXwLUADAA4ArAhDJI6bPiKkQ1agAIA8gAsAtlhBMQbDgFUBfVrpQBZHGiwBXHjjEEAtNQVLeVzViSDJ5BlFxTQ0PLD4sVkIeU1EgA"
-			(at 0 0 90)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -29573,7 +29573,7 @@
 			(uuid "9e6afdf8-d81c-49e2-8813-dc5f04527fb0")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(uuid "f4721e6a-fc3e-4772-9809-8bb2fd1e104d")
 			(effects
@@ -29585,7 +29585,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0 270)
+			(at -0.825 0 180)
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
@@ -29594,7 +29594,7 @@
 			(uuid "ca8da979-5d3f-45b2-95eb-3e4d73beafaa")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0 270)
+			(at 0.825 0 180)
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
@@ -29778,7 +29778,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "34f0b496-37cc-45c2-a077-0fbfc79320b9")
-		(at 164.025 114.625)
+		(at 164.016885 112.914861)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R112"
@@ -30098,7 +30098,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "3b6aa8e4-7997-4749-97b5-c41897b40983")
-		(at 164.05 105.75 180)
+		(at 164.05 105.15 180)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C45"
@@ -30807,7 +30807,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "42a0141a-9f42-499b-bfaa-f2c3660808ce")
-		(at 174.6 116.7)
+		(at 174.591885 114.989861)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C54"
@@ -30953,11 +30953,11 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "43e05729-cf00-4ee3-af2a-548238059636")
-		(at 163.7 130.175 -90)
+		(at 161.925 116.6)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R136"
-			(at 0 1.43 90)
+			(at 0 1.43 0)
 			(layer "B.SilkS")
 			(uuid "9cd3ee77-30e5-4df4-81b2-bae1224c0001")
 			(effects
@@ -30969,7 +30969,7 @@
 			)
 		)
 		(property "Value" "22"
-			(at 0 -1.43 90)
+			(at 0 -1.43 0)
 			(layer "B.Fab")
 			(uuid "c193abeb-3317-481e-b93f-abc93c3efe8b")
 			(effects
@@ -30981,7 +30981,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "f04969a5-938e-4ef5-94c5-5b83f21c9444")
@@ -30994,7 +30994,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "d0a2ae57-5a5c-4f13-916a-184c5fdd36d2")
@@ -31007,7 +31007,7 @@
 			)
 		)
 		(property "url" "https://www.digikey.com/en/products/detail/yageo/AC0603JR-0722RL/5896409?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJgBZ4BdAgBwBcoQBlVgJwEsAdgHMQAXwLUADAA4ArAhDJI6bPiKkQ1agAIA8gAsAtlhBMQbDgFUBfVrpQBZHGiwBXHjjEEAtNQVLeVzViSDJ5BlFxTQ0PLD4sVkIeU1EgA"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -31026,16 +31026,6 @@
 		(sheetfile "override_board_v2.kicad_sch")
 		(attr smd)
 		(fp_line
-			(start -0.237258 0.5225)
-			(end 0.237258 0.5225)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "e4d30499-a3d0-4f1e-b190-c61bf268f53c")
-		)
-		(fp_line
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
@@ -31044,6 +31034,16 @@
 			)
 			(layer "B.SilkS")
 			(uuid "80083426-aa65-4324-9183-cf7613184946")
+		)
+		(fp_line
+			(start -0.237258 0.5225)
+			(end 0.237258 0.5225)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "e4d30499-a3d0-4f1e-b190-c61bf268f53c")
 		)
 		(fp_rect
 			(start -1.48 0.73)
@@ -31068,7 +31068,7 @@
 			(uuid "d440622d-4b35-4d5c-8428-bb046153db17")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(uuid "8ccb037c-aa5b-4d89-beef-1bed227b0406")
 			(effects
@@ -31080,7 +31080,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0 270)
+			(at -0.825 0)
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
@@ -31089,7 +31089,7 @@
 			(uuid "396d9dc8-1e52-47ca-be56-3b4f9824b8ed")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0 270)
+			(at 0.825 0)
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
@@ -31113,7 +31113,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "46a249b9-db37-4fa7-a72b-c8f6f303f392")
-		(at 157.425 113.025 180)
+		(at 157.416885 111.314861 180)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C46"
@@ -31662,7 +31662,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "4885d9ae-9ae2-43f8-aa92-ae66c92cb861")
-		(at 157.45 105.85)
+		(at 157.45 105.25)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C43"
@@ -32246,7 +32246,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "536e5729-6c9a-49dc-b7bb-c9c934cfe81d")
-		(at 167 116.1)
+		(at 166.991885 114.389861)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R117"
@@ -33004,7 +33004,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "62b65739-a013-4e42-b54e-f5242528cc51")
-		(at 164.05 108.75)
+		(at 164.05 108.15)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R110"
@@ -33164,11 +33164,11 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "63864071-9e17-4b92-8e2d-1671a4b1f5a7")
-		(at 157.5 130.475 -90)
+		(at 155.625 116.6)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R123"
-			(at 0 1.43 90)
+			(at 0 1.43 0)
 			(layer "B.SilkS")
 			(uuid "f012d085-e05e-410f-94eb-0ad06df15ddf")
 			(effects
@@ -33180,7 +33180,7 @@
 			)
 		)
 		(property "Value" "22"
-			(at 0 -1.43 90)
+			(at 0 -1.43 0)
 			(layer "B.Fab")
 			(uuid "c1dabd08-2fd5-42ee-9b88-e2f6c69be803")
 			(effects
@@ -33192,7 +33192,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "a1379fcc-45e7-46bc-aaba-73ff9326c706")
@@ -33205,7 +33205,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "076bd1f3-c192-480d-82fd-8a20c9fc863c")
@@ -33218,7 +33218,7 @@
 			)
 		)
 		(property "url" "https://www.digikey.com/en/products/detail/yageo/AC0603JR-0722RL/5896409?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJgBZ4BdAgBwBcoQBlVgJwEsAdgHMQAXwLUADAA4ArAhDJI6bPiKkQ1agAIA8gAsAtlhBMQbDgFUBfVrpQBZHGiwBXHjjEEAtNQVLeVzViSDJ5BlFxTQ0PLD4sVkIeU1EgA"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -33237,16 +33237,6 @@
 		(sheetfile "override_board_v2.kicad_sch")
 		(attr smd)
 		(fp_line
-			(start -0.237258 0.5225)
-			(end 0.237258 0.5225)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "2501b192-7c36-475c-ac7a-ea88f0268c3e")
-		)
-		(fp_line
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
@@ -33255,6 +33245,16 @@
 			)
 			(layer "B.SilkS")
 			(uuid "e4972031-dd44-4861-952b-5fd0cef1e0e9")
+		)
+		(fp_line
+			(start -0.237258 0.5225)
+			(end 0.237258 0.5225)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "2501b192-7c36-475c-ac7a-ea88f0268c3e")
 		)
 		(fp_rect
 			(start -1.48 0.73)
@@ -33279,7 +33279,7 @@
 			(uuid "74007d09-ddc4-47dd-b105-fe8554244e2b")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(uuid "8167bc32-b17c-48f8-aa4d-b69a3d11357b")
 			(effects
@@ -33291,7 +33291,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0 270)
+			(at -0.825 0)
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
@@ -33300,7 +33300,7 @@
 			(uuid "a2a77019-f381-40c9-aeb9-624b80845db6")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0 270)
+			(at 0.825 0)
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
@@ -33324,7 +33324,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23-5"
 		(layer "B.Cu")
 		(uuid "63c5fce2-1429-46a4-bd57-15613484456e")
-		(at 174.6 113.8 -90)
+		(at 174.591885 112.089861 -90)
 		(descr "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U27"
@@ -33727,11 +33727,11 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "64b8f41a-abe2-44b7-86a3-3c48a516efdd")
-		(at 167.8 130.175 -90)
+		(at 168.575 116.6 180)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R133"
-			(at 0 1.43 90)
+			(at 0 2.13 0)
 			(layer "B.SilkS")
 			(uuid "ab65ed2b-7385-4bd5-9038-e3b5ee86edf7")
 			(effects
@@ -33743,7 +33743,7 @@
 			)
 		)
 		(property "Value" "22"
-			(at 0 -1.43 90)
+			(at 0 -1.43 0)
 			(layer "B.Fab")
 			(uuid "bd8d0534-bcdb-4cb1-ac70-22f94eba24f9")
 			(effects
@@ -33755,7 +33755,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "60846311-5c0a-4333-8ec8-be7189a1817f")
@@ -33768,7 +33768,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "3783a187-fc89-4645-a2d2-f2f699f406db")
@@ -33781,7 +33781,7 @@
 			)
 		)
 		(property "url" "https://www.digikey.com/en/products/detail/yageo/AC0603JR-0722RL/5896409?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJgBZ4BdAgBwBcoQBlVgJwEsAdgHMQAXwLUADAA4ArAhDJI6bPiKkQ1agAIA8gAsAtlhBMQbDgFUBfVrpQBZHGiwBXHjjEEAtNQVLeVzViSDJ5BlFxTQ0PLD4sVkIeU1EgA"
-			(at 0 0 90)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -33842,7 +33842,7 @@
 			(uuid "ce3f8539-3a6e-4b6b-994e-ba50ae13ea17")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(uuid "2885d81d-0832-4f7e-b021-26375a9f2690")
 			(effects
@@ -33854,7 +33854,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0 270)
+			(at -0.825 0 180)
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
@@ -33863,7 +33863,7 @@
 			(uuid "c96a82c5-134f-41b7-970f-bb24d5d3e9b0")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0 270)
+			(at 0.825 0 180)
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
@@ -33887,7 +33887,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "64c65705-5e67-4cc4-b104-e741c52bcce3")
-		(at 164.05 107.25)
+		(at 164.05 106.65)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R109"
@@ -34207,7 +34207,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "734f4638-cd93-4300-8369-358ce0da16ef")
-		(at 167.025 108.75)
+		(at 167.025 108.15)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R114"
@@ -34673,7 +34673,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "77e5f647-f6c7-479a-9107-47f2a2c07516")
-		(at 157.45 107.35)
+		(at 157.45 106.75)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R108"
@@ -34993,7 +34993,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "7cefcddd-826f-4017-9ea9-3b1097118a39")
-		(at 167 113.1 180)
+		(at 166.991885 111.389861 180)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C52"
@@ -36154,7 +36154,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "8b466144-84f8-41cd-855c-a40df63b6cf4")
-		(at 167.025 105.75 180)
+		(at 167.025 105.15 180)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C49"
@@ -37218,7 +37218,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "95e7cb9e-52e6-4ce9-adb0-8e65f2853c5a")
-		(at 157.425 116.025 180)
+		(at 157.416885 114.314861 180)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C47"
@@ -38004,7 +38004,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23-5"
 		(layer "B.Cu")
 		(uuid "a1580beb-c7c7-43ec-a243-6ff469d6430c")
-		(at 174.525 106.6 -90)
+		(at 174.525 106 -90)
 		(descr "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U25"
@@ -38407,11 +38407,11 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "a3260de8-be07-4fae-ab1d-3bc1dbd3dd02")
-		(at 165.2 130.175 -90)
+		(at 165.125 116.6)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R135"
-			(at 0 1.43 90)
+			(at 0 1.43 0)
 			(layer "B.SilkS")
 			(uuid "c53eec57-3ce6-4fbd-9724-c9eeea406592")
 			(effects
@@ -38423,7 +38423,7 @@
 			)
 		)
 		(property "Value" "22"
-			(at 0 -1.43 90)
+			(at 0 -1.43 0)
 			(layer "B.Fab")
 			(uuid "85f397bc-e87d-4acc-98d7-908ed349a1cf")
 			(effects
@@ -38435,7 +38435,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "d2e76870-aeba-45fb-9d21-0889a1c8901e")
@@ -38448,7 +38448,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "d5a28c98-af0e-4095-8cbe-ac77fb3a06a8")
@@ -38461,7 +38461,7 @@
 			)
 		)
 		(property "url" "https://www.digikey.com/en/products/detail/yageo/AC0603JR-0722RL/5896409?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJgBZ4BdAgBwBcoQBlVgJwEsAdgHMQAXwLUADAA4ArAhDJI6bPiKkQ1agAIA8gAsAtlhBMQbDgFUBfVrpQBZHGiwBXHjjEEAtNQVLeVzViSDJ5BlFxTQ0PLD4sVkIeU1EgA"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -38480,16 +38480,6 @@
 		(sheetfile "override_board_v2.kicad_sch")
 		(attr smd)
 		(fp_line
-			(start -0.237258 0.5225)
-			(end 0.237258 0.5225)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "a7dc6050-531c-450c-b7b0-78ad4e4dd07c")
-		)
-		(fp_line
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
 			(stroke
@@ -38498,6 +38488,16 @@
 			)
 			(layer "B.SilkS")
 			(uuid "386b42a7-a09c-4f3f-8000-0ffdac0c5ae9")
+		)
+		(fp_line
+			(start -0.237258 0.5225)
+			(end 0.237258 0.5225)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "a7dc6050-531c-450c-b7b0-78ad4e4dd07c")
 		)
 		(fp_rect
 			(start -1.48 0.73)
@@ -38522,7 +38522,7 @@
 			(uuid "925dad16-8adf-4ea9-85f8-428eb647068b")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(uuid "14f8dbf1-6a82-4d21-a1c4-f094391c2e83")
 			(effects
@@ -38534,7 +38534,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0 270)
+			(at -0.825 0)
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
@@ -38543,7 +38543,7 @@
 			(uuid "9e1a6dc9-8741-4163-962c-7b123b44ba9d")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0 270)
+			(at 0.825 0)
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
@@ -40035,7 +40035,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "b3a8fa69-7cf5-4fcb-b74b-fbe654f7e2f6")
-		(at 177.025 106.6 -90)
+		(at 177.025 106 -90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R116"
@@ -41642,11 +41642,11 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "c835cc94-4650-4ae1-8ef6-3d3ba7ca1763")
-		(at 159 130.475 -90)
+		(at 158.675 116.6 180)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R122"
-			(at 0 1.43 90)
+			(at 0 1.43 0)
 			(layer "B.SilkS")
 			(uuid "231b9b1f-39d0-4a34-9e1e-4ede060b6b7b")
 			(effects
@@ -41658,7 +41658,7 @@
 			)
 		)
 		(property "Value" "22"
-			(at 0 -1.43 90)
+			(at 0 -1.43 0)
 			(layer "B.Fab")
 			(uuid "b34e9d15-4c06-4f59-9b0f-6abfd5ee44ed")
 			(effects
@@ -41670,7 +41670,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "a57c13c0-98e8-4ae7-a3ed-8a3340098179")
@@ -41683,7 +41683,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "721a2a68-64bd-4acf-bf20-4eeb6bd0fcf2")
@@ -41696,7 +41696,7 @@
 			)
 		)
 		(property "url" "https://www.digikey.com/en/products/detail/yageo/AC0603JR-0722RL/5896409?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJgBZ4BdAgBwBcoQBlVgJwEsAdgHMQAXwLUADAA4ArAhDJI6bPiKkQ1agAIA8gAsAtlhBMQbDgFUBfVrpQBZHGiwBXHjjEEAtNQVLeVzViSDJ5BlFxTQ0PLD4sVkIeU1EgA"
-			(at 0 0 90)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -41757,7 +41757,7 @@
 			(uuid "6eef87f1-fe5e-4d12-ac51-925c2c27de9d")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(uuid "1c5ef2de-42d8-45fa-a443-97331907ce1d")
 			(effects
@@ -41769,7 +41769,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0 270)
+			(at -0.825 0 180)
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
@@ -41778,7 +41778,7 @@
 			(uuid "17afc7b6-d46c-40d2-b5e1-3eaebe4e2151")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0 270)
+			(at 0.825 0 180)
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
@@ -43866,7 +43866,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "d2654d32-ae7b-439a-975c-04a5cba24e5c")
-		(at 167.025 107.25 180)
+		(at 167.025 106.65 180)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R115"
@@ -45134,7 +45134,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "dca00798-1c81-4bde-8de7-6fb3f21fa0ae")
-		(at 164.025 116.125)
+		(at 164.016885 114.414861)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R113"
@@ -45294,7 +45294,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "e3a4b0a4-b09b-41e6-8d13-4d3ef7e3f34f")
-		(at 174.525 109.4)
+		(at 174.525 108.8)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C51"
@@ -45830,7 +45830,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23-5"
 		(layer "B.Cu")
 		(uuid "e745e729-921a-4598-9ecb-1f7183fc2e2f")
-		(at 160.75 107.35 -90)
+		(at 160.75 106.75 -90)
 		(descr "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U22"
@@ -46233,7 +46233,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "e76ec7b0-8052-4da3-b00f-84cf6e976a5b")
-		(at 157.45 108.85 180)
+		(at 157.45 108.25 180)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C44"
@@ -46249,7 +46249,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 0 -1.43 0)
+			(at 0.35 0.25 0)
 			(layer "B.Fab")
 			(uuid "1d080a54-e6b0-499e-beb2-6ccfac4664d2")
 			(effects
@@ -47102,7 +47102,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23-5"
 		(layer "B.Cu")
 		(uuid "ebbca79f-a6aa-4070-b5d2-ff2d89366ca8")
-		(at 170.6 113.85)
+		(at 170.591885 112.139861)
 		(descr "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U26"
@@ -47118,7 +47118,7 @@
 			)
 		)
 		(property "Value" "TLV9061xDBV"
-			(at -0.175 -4.0125 0)
+			(at -0.175 -4.6125 0)
 			(layer "B.Fab")
 			(uuid "f3981f1e-057a-4acd-a810-40ae049d829f")
 			(effects
@@ -48360,7 +48360,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "f3f30100-6b2b-4a84-9683-92a3e9ade337")
-		(at 177.2 113.7 -90)
+		(at 177.191885 111.989861 -90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R119"
@@ -48520,7 +48520,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "f47b6312-4d17-482c-868d-0c6f54f10664")
-		(at 164.025 113.125 180)
+		(at 164.016885 111.414861 180)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C48"
@@ -49375,7 +49375,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "fefeb4da-c45c-41a5-a47c-841a4b0b1250")
-		(at 167 114.6 180)
+		(at 166.991885 112.889861 180)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R118"
