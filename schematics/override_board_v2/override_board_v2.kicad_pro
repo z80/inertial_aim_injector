@@ -615,40 +615,8 @@
       "Root"
     ],
     [
-      "8be69295-6515-4150-9a0e-2d5fcf26511e",
-      "dual_open_drain_out"
-    ],
-    [
       "be726d7b-a930-4abd-aa01-f8a2ab443272",
       "dual_open_drain_in"
-    ],
-    [
-      "7249411e-56a0-40ce-ad6d-29c4504ab80c",
-      "dual_open_drain_out1"
-    ],
-    [
-      "a822bdaa-ffae-47d2-9418-3274270512de",
-      "dual_open_drain_out2"
-    ],
-    [
-      "210f364b-e08a-4c70-8404-e27ca3eec97c",
-      "dual_open_drain_out3"
-    ],
-    [
-      "4f1de2f1-9d62-48f8-9707-2fe9ebf8638f",
-      "dual_open_drain_out4"
-    ],
-    [
-      "b654f9cb-8709-481e-ac7e-9a2a19d8fd90",
-      "dual_open_drain_out5"
-    ],
-    [
-      "544a7e99-a5b2-4485-951b-1b85aa6e19d0",
-      "dual_open_drain_out6"
-    ],
-    [
-      "e315a886-6a82-4e02-bdd6-d011e1c572a5",
-      "dual_open_drain_out7"
     ],
     [
       "82a38f63-33da-47ca-9fb8-9fa57e98c0ab",

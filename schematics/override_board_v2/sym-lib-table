@@ -2,4 +2,5 @@
   (version 7)
   (lib (name "sn74lvc165a")(type "KiCad")(uri "${KIPRJMOD}/sn74lvc165a.kicad_sym")(options "")(descr ""))
   (lib (name "sn74lvc595a")(type "KiCad")(uri "${KIPRJMOD}/sn74lvc595a.kicad_sym")(options "")(descr ""))
+  (lib (name "sn74ac596")(type "KiCad")(uri "${KIPRJMOD}/sn74ac596.kicad_sym")(options "")(descr ""))
 )
