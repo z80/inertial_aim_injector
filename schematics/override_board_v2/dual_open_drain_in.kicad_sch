@@ -805,7 +805,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "220k"
 			(at 144.78 127 90)
 			(effects
 				(font
@@ -840,7 +840,7 @@
 				(hide yes)
 			)
 		)
-		(property "URL" "https://www.digikey.com/en/products/detail/yageo/RC0603JR-1010KL/13694233"
+		(property "URL" "https://www.digikey.com/en/products/detail/koa-speer-electronics-inc/RK73B1JTTD224J/9844742?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJgBZ4BdAgBwBcoQBlVgJwEsAdgHMQAXwLUADAA4ArAhDJI6bPiKkQ1KQAIA1gHkAFgFssIJiDYcAqgL6t9KALI40WAK48cYggFpqCkq87mrEkGTyDOIgvpSBUMGhGhBRoqJAA"
 			(at 144.78 129.54 90)
 			(effects
 				(font
@@ -1102,7 +1102,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "220k"
 			(at 148.59 137.1599 0)
 			(effects
 				(font
@@ -1138,7 +1138,7 @@
 				(hide yes)
 			)
 		)
-		(property "url" "https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100KL/726889"
+		(property "url" "https://www.digikey.com/en/products/detail/koa-speer-electronics-inc/RK73B1JTTD224J/9844742?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJgBZ4BdAgBwBcoQBlVgJwEsAdgHMQAXwLUADAA4ArAhDJI6bPiKkQ1KQAIA1gHkAFgFssIJiDYcAqgL6t9KALI40WAK48cYggFpqCkq87mrEkGTyDOIgvpSBUMGhGhBRoqJAA"
 			(at 151.13 135.89 0)
 			(effects
 				(font
@@ -1208,7 +1208,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "220k"
 			(at 144.78 78.74 90)
 			(effects
 				(font
@@ -1243,7 +1243,7 @@
 				(hide yes)
 			)
 		)
-		(property "URL" "https://www.digikey.com/en/products/detail/yageo/RC0603JR-1010KL/13694233"
+		(property "URL" "https://www.digikey.com/en/products/detail/koa-speer-electronics-inc/RK73B1JTTD224J/9844742?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJgBZ4BdAgBwBcoQBlVgJwEsAdgHMQAXwLUADAA4ArAhDJI6bPiKkQ1KQAIA1gHkAFgFssIJiDYcAqgL6t9KALI40WAK48cYggFpqCkq87mrEkGTyDOIgvpSBUMGhGhBRoqJAA"
 			(at 144.78 81.28 90)
 			(effects
 				(font
@@ -1408,7 +1408,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "47k"
 			(at 133.35 69.85 90)
 			(effects
 				(font
@@ -1443,7 +1443,7 @@
 				(hide yes)
 			)
 		)
-		(property "URL" "https://www.digikey.com/en/products/detail/yageo/RC0603JR-1010KL/13694233"
+		(property "URL" "https://www.digikey.com/en/products/detail/panasonic-industry/ERJ-3GEYJ473V/135787?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJgBZ4BdAgBwBcoQBlVgJwEsAdgHMQAXwLUADAA4ArAhDJI6bPiKkQtAOwACANYB5ABYBbLCCYg2HAKoC%2BrAygCyONFgCuPHGIIBaagUlXg81YkgyeQZxED9KIKgQsI0IaNFRIA"
 			(at 130.81 69.85 90)
 			(effects
 				(font
@@ -1719,7 +1719,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "47k"
 			(at 133.35 118.11 90)
 			(effects
 				(font
@@ -1754,7 +1754,7 @@
 				(hide yes)
 			)
 		)
-		(property "URL" "https://www.digikey.com/en/products/detail/yageo/RC0603JR-1010KL/13694233"
+		(property "URL" "https://www.digikey.com/en/products/detail/panasonic-industry/ERJ-3GEYJ473V/135787?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJgBZ4BdAgBwBcoQBlVgJwEsAdgHMQAXwLUADAA4ArAhDJI6bPiKkQtAOwACANYB5ABYBbLCCYg2HAKoC%2BrAygCyONFgCuPHGIIBaagUlXg81YkgyeQZxED9KIKgQsI0IaNFRIA"
 			(at 130.81 118.11 90)
 			(effects
 				(font
@@ -1826,7 +1826,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "220k"
 			(at 148.59 88.8999 0)
 			(effects
 				(font
@@ -1862,7 +1862,7 @@
 				(hide yes)
 			)
 		)
-		(property "url" "https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100KL/726889"
+		(property "url" "https://www.digikey.com/en/products/detail/koa-speer-electronics-inc/RK73B1JTTD224J/9844742?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJgBZ4BdAgBwBcoQBlVgJwEsAdgHMQAXwLUADAA4ArAhDJI6bPiKkQ1KQAIA1gHkAFgFssIJiDYcAqgL6t9KALI40WAK48cYggFpqCkq87mrEkGTyDOIgvpSBUMGhGhBRoqJAA"
 			(at 151.13 87.63 0)
 			(effects
 				(font
