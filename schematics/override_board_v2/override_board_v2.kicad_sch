@@ -10979,7 +10979,7 @@
 		(uuid "48575dd8-7496-435d-b3df-d6c3caa3ac84")
 	)
 	(label "dac_out_en_e"
-		(at 260.35 365.76 180)
+		(at 260.35 358.14 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12499,7 +12499,7 @@
 		(uuid "da5774af-396e-48ae-8e56-889a7e7bd739")
 	)
 	(label "dac_out_en_c"
-		(at 260.35 358.14 180)
+		(at 260.35 369.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12549,7 +12549,7 @@
 		(uuid "dcbdba07-5b5f-4e08-afb9-7de2b7a74f13")
 	)
 	(label "dac_out_en_f"
-		(at 260.35 369.57 180)
+		(at 260.35 361.95 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12779,7 +12779,7 @@
 		(uuid "f19fc509-226a-44a7-9505-738abd6605fc")
 	)
 	(label "dac_out_en_d"
-		(at 260.35 361.95 180)
+		(at 260.35 365.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
