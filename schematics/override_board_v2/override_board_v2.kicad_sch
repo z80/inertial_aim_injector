@@ -10379,7 +10379,7 @@
 		(uuid "1bcb6dfb-78ad-43d5-9b4f-79a15a2e4c43")
 	)
 	(label "d_io_7"
-		(at 355.6 88.9 0)
+		(at 355.6 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10409,7 +10409,7 @@
 		(uuid "1d967609-5e37-4702-bfef-60ba119be76f")
 	)
 	(label "d_io_3"
-		(at 355.6 78.74 0)
+		(at 355.6 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10439,7 +10439,7 @@
 		(uuid "1fa5c47c-44d7-4d84-8451-600fb1caa637")
 	)
 	(label "d_io_12"
-		(at 416.56 81.28 0)
+		(at 416.56 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10649,7 +10649,7 @@
 		(uuid "30d4c44f-fa49-4e8c-9a6d-e7189e06c506")
 	)
 	(label "d_in_5"
-		(at 410.21 173.99 0)
+		(at 410.21 153.67 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10759,7 +10759,7 @@
 		(uuid "38e09cb7-df93-4e7c-a0ea-30a0170d897f")
 	)
 	(label "d_in_2"
-		(at 410.21 153.67 0)
+		(at 410.21 173.99 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11339,7 +11339,7 @@
 		(uuid "645bb4b3-11a3-47e5-afc6-ecd00b7ecce1")
 	)
 	(label "d_io_2"
-		(at 472.44 149.86 0)
+		(at 472.44 154.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11399,7 +11399,7 @@
 		(uuid "6817d5f1-6cdd-4916-ba01-3a8e2e264b37")
 	)
 	(label "d_io_13"
-		(at 416.56 83.82 0)
+		(at 416.56 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11479,7 +11479,7 @@
 		(uuid "6da09714-a417-4782-bc5f-06ca0c2c2800")
 	)
 	(label "d_io_15"
-		(at 416.56 88.9 0)
+		(at 416.56 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11519,7 +11519,7 @@
 		(uuid "71c16272-10ed-46d3-9ea4-99c6e99734cc")
 	)
 	(label "d_io_5"
-		(at 364.49 173.99 180)
+		(at 364.49 153.67 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11529,7 +11529,7 @@
 		(uuid "72998bf5-ed87-4818-afb9-181897119bdc")
 	)
 	(label "d_io_3"
-		(at 472.44 152.4 0)
+		(at 472.44 157.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11719,7 +11719,7 @@
 		(uuid "8a331826-f998-4714-9220-a3f3893a126d")
 	)
 	(label "d_io_2"
-		(at 364.49 153.67 180)
+		(at 364.49 173.99 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11739,7 +11739,7 @@
 		(uuid "8dba1c5f-4eaf-44eb-85ab-2e51c9604e71")
 	)
 	(label "d_io_5"
-		(at 472.44 157.48 0)
+		(at 472.44 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11909,7 +11909,7 @@
 		(uuid "9f5040b0-b67a-41c5-baa9-f1c2ee2c6519")
 	)
 	(label "d_io_4"
-		(at 472.44 154.94 0)
+		(at 472.44 152.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12189,7 +12189,7 @@
 		(uuid "c182cd96-bc7f-4b39-9014-e00645478fcb")
 	)
 	(label "d_io_5"
-		(at 355.6 83.82 0)
+		(at 355.6 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12419,7 +12419,7 @@
 		(uuid "d625c1a9-bfbe-40d9-b6ff-7cd41bc9794f")
 	)
 	(label "d_io_10"
-		(at 416.56 76.2 0)
+		(at 416.56 81.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12729,7 +12729,7 @@
 		(uuid "ec752e5e-5d88-4e93-b270-db471bd83ab8")
 	)
 	(label "d_io_14"
-		(at 416.56 86.36 0)
+		(at 416.56 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
