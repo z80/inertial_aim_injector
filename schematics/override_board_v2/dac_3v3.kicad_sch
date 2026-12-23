@@ -762,6 +762,12 @@
 		(uuid "d2777c3b-0881-45f3-b5a5-2606004e1607")
 	)
 	(junction
+		(at 166.37 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "de1aa0d9-defe-4c23-8303-a35309d02d72")
+	)
+	(junction
 		(at 154.94 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -799,7 +805,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 97.79) (xy 170.18 97.79)
+			(xy 161.29 97.79) (xy 166.37 97.79)
 		)
 		(stroke
 			(width 0)
@@ -909,6 +915,16 @@
 	)
 	(wire
 		(pts
+			(xy 166.37 97.79) (xy 166.37 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ef68033-f2b9-4f08-b9d9-d062ffe40659")
+	)
+	(wire
+		(pts
 			(xy 147.32 62.23) (xy 147.32 64.77)
 		)
 		(stroke
@@ -949,6 +965,16 @@
 	)
 	(wire
 		(pts
+			(xy 166.37 97.79) (xy 170.18 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1bf1785-5a16-401f-8561-5d972ad46497")
+	)
+	(wire
+		(pts
 			(xy 105.41 90.17) (xy 105.41 93.98)
 		)
 		(stroke
@@ -956,6 +982,16 @@
 			(type default)
 		)
 		(uuid "c5f09068-0e39-418e-b5d3-fd69af9de435")
+	)
+	(wire
+		(pts
+			(xy 166.37 107.95) (xy 166.37 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d10abddc-2c47-4214-9532-92e7226d1bf5")
 	)
 	(wire
 		(pts
@@ -1333,6 +1369,76 @@
 				)
 				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/dcb064c9-203c-401b-89d6-cb4af56fb28e"
 					(reference "U15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 166.37 110.49 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4a29088c-fe46-4d7e-9f87-9c463f56e581")
+		(property "Reference" "#PWR047"
+			(at 166.37 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 166.37 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 166.37 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 166.37 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e1889549-d4e0-4802-91e5-1aa6044f078e")
+		)
+		(instances
+			(project "override_board_v2"
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/8ad599a9-3441-4ce2-8d64-669e3f68db6c"
+					(reference "#PWR055")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/dcb064c9-203c-401b-89d6-cb4af56fb28e"
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -2081,6 +2187,86 @@
 				)
 				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/dcb064c9-203c-401b-89d6-cb4af56fb28e"
 					(reference "R93")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 166.37 104.14 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f7a566ae-35c7-4245-b1dd-73fa56cd268a")
+		(property "Reference" "R5"
+			(at 168.402 104.14 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "220k"
+			(at 163.83 104.14 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 164.592 104.14 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 166.37 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 166.37 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "URL" "https://www.digikey.com/en/products/detail/koa-speer-electronics-inc/RK73B1JTTD224J/9844742?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJgBZ4BdAgBwBcoQBlVgJwEsAdgHMQAXwLUADAA4ArAhDJI6bPiKkQ1KQAIA1gHkAFgFssIJiDYcAqgL6t9KALI40WAK48cYggFpqCkq87mrEkGTyDOIgvpSBUMGhGhBRoqJAA"
+			(at 166.37 104.14 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "dc12c8b3-0207-4c63-b29a-d185a97ac311")
+		)
+		(pin "1"
+			(uuid "efa30f11-072e-4517-889b-b144c4bc95b4")
+		)
+		(instances
+			(project "override_board_v2"
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/8ad599a9-3441-4ce2-8d64-669e3f68db6c"
+					(reference "R12")
+					(unit 1)
+				)
+				(path "/3eb9b353-37a2-45c1-a16e-863bb59fe5e3/dcb064c9-203c-401b-89d6-cb4af56fb28e"
+					(reference "R5")
 					(unit 1)
 				)
 			)

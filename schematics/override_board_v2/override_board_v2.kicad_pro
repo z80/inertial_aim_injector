@@ -48,11 +48,28 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "min_clearance": 0.2
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|177165000|119975000|a235692a-4566-48f9-bf0c-05dbde471744|e7cbc411-53cd-47ac-86b8-45968d2f6ab2",
+          ""
+        ],
+        [
+          "courtyards_overlap|177165000|122515000|4cdafeea-686a-4760-8704-92c8d47bab4a|e7cbc411-53cd-47ac-86b8-45968d2f6ab2",
+          ""
+        ],
+        [
+          "courtyards_overlap|177165000|83295000|072621a5-fb13-4c13-8827-001597f7e029|73353c80-1038-477a-937e-8ada526776d8",
+          ""
+        ],
+        [
+          "courtyards_overlap|177165000|85835000|072621a5-fb13-4c13-8827-001597f7e029|ed96c8e7-61a1-4784-b171-1ad108803ed8",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -99,7 +116,7 @@
         "silk_overlap": "warning",
         "skew_out_of_range": "error",
         "solder_mask_bridge": "error",
-        "starved_thermal": "error",
+        "starved_thermal": "ignore",
         "text_height": "warning",
         "text_on_edge_cuts": "error",
         "text_thickness": "warning",
